@@ -2,10 +2,10 @@
 
 # Hi 👋, I'm Thawisuth Prangsriaroon
 
-**Tech, Web Development & AI Enthusiast from Thailand**
+**Web Developer · Coding · UI/UX Design**
 
 <p>
-  <img src="https://img.shields.io/badge/Location-Thailand-1E88E5?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
+  <img src="https://img.shields.io/badge/Location-Krabi%2C%20Thailand-204C63?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
   <a href="mailto:68219010040@kbtc.ac.th">
     <img src="https://img.shields.io/badge/Email-68219010040%40kbtc.ac.th-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
@@ -17,9 +17,20 @@
 
 ### 👨‍💻 About Me
 
-- 🌍 Based in **Thailand**
-- 💡 Interested in **Web Development, Programming, Hardware (Arduino), Creative Design & AI**
+- 🎓 Student at **Krabi Technical College** (Based in Krabi, Thailand)
+- 💻 Passionate about building new things through **code and design**
+- 🚀 Always eager to **learn new technologies** and create useful work for others
+- 🎯 Focused on **Web Development, Coding, UI/UX Design, Hardware (Arduino) & AI**
 - 📫 Reach me at **[68219010040@kbtc.ac.th](mailto:68219010040@kbtc.ac.th)**
+
+---
+
+### 🎓 Education
+
+| Institution | Period | Program / Level | GPAX |
+| :--- | :---: | :--- | :---: |
+| **Krabi Technical College** | 2025 – 2026 | Vocational Education (อาชีวศึกษา) | 3.20 |
+| **Ammartpanichnukul School** | 2022 – 2025 | Secondary Education (มัธยมศึกษา) | 2.80 |
 
 ---
 
@@ -32,22 +43,42 @@
   <a href="https://www.php.net/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/php-colored.svg" alt="PHP" title="PHP" width="38" height="38" /></a>
   <a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" alt="HTML5" title="HTML5" width="38" height="38" /></a>
   <a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" alt="CSS3" title="CSS3" width="38" height="38" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" alt="JavaScript" title="JavaScript" width="38" height="38" /></a>
   <a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" alt="Bootstrap" title="Bootstrap" width="38" height="38" /></a>
+  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" alt="Tailwind CSS" title="Tailwind CSS" width="38" height="38" /></a>
 </p>
 
 **Cloud, Dev Tools & Hardware**
 <p align="left">
   <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="38" height="38" /></a>
+  <a href="https://github.com/thawisuth5485-a11y" target="_blank" rel="noreferrer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" />
+      <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="38" height="38" alt="GitHub" title="GitHub" />
+    </picture>
+  </a>
   <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="38" height="38" /></a>
   <a href="https://cloud.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/googlecloud-colored.svg" alt="Google Cloud" title="Google Cloud" width="38" height="38" /></a>
   <a href="https://store.arduino.cc/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/arduino-colored.svg" alt="Arduino" title="Arduino" width="38" height="38" /></a>
 </p>
 
-**Design & Multimedia**
+**Design, UI/UX & Multimedia**
 <p align="left">
+  <a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" alt="Figma" title="Figma" width="38" height="38" /></a>
   <a href="https://www.adobe.com/products/photoshop.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/photoshop-colored-dark.svg" alt="Photoshop" title="Photoshop" width="38" height="38" /></a>
   <a href="https://www.adobe.com/products/illustrator.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/illustrator-colored-dark.svg" alt="Illustrator" title="Illustrator" width="38" height="38" /></a>
   <a href="https://www.adobe.com/products/premiere.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/premierepro-colored-dark.svg" alt="Premiere Pro" title="Premiere Pro" width="38" height="38" /></a>
+</p>
+
+**Core & Soft Skills**
+<p align="left">
+  <img src="https://img.shields.io/badge/Responsive_Web_Design-204C63?style=flat-square" alt="Responsive Web Design" />
+  <img src="https://img.shields.io/badge/UI%2FUX_Design-204C63?style=flat-square" alt="UI/UX Design" />
+  <img src="https://img.shields.io/badge/Web_Layout-204C63?style=flat-square" alt="Web Layout" />
+  <img src="https://img.shields.io/badge/Problem_Solving-6E89A6?style=flat-square" alt="Problem Solving" />
+  <img src="https://img.shields.io/badge/Teamwork-6E89A6?style=flat-square" alt="Teamwork" />
+  <img src="https://img.shields.io/badge/Continuous_Learning-6E89A6?style=flat-square" alt="Continuous Learning" />
 </p>
 
 ---
