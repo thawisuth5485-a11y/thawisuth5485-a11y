@@ -86,29 +86,35 @@
 ### 🏆 Certificates & Training
 
 <p align="left">
+  <img src="https://img.shields.io/badge/Microsoft_%26_ATSI-AI_Clip_%26_Poster-0078D4?style=for-the-badge" alt="สร้างคลิปและโปสเตอร์ด้วย AI แบบมือโปร" />
   <img src="https://img.shields.io/badge/Google-AI_Essentials-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google AI Essentials" />
   <img src="https://img.shields.io/badge/Google-Prompting_Essentials-34A853?style=for-the-badge&logo=google&logoColor=white" alt="Google Prompting Essentials" />
   <img src="https://img.shields.io/badge/SEED_CREATOR-AI_Literacy-7CB342?style=for-the-badge" alt="SEED CREATOR AI Literacy" />
 </p>
 
 <p align="center">
-  <a href="./certificates/google-ai-essentials.jpg">
-    <img src="./certificates/google-ai-essentials.jpg" width="48%" alt="Google AI Essentials Certificate" />
+  <a href="./certificates/ai-clip-poster-2026.jpg">
+    <img src="./certificates/ai-clip-poster-2026.jpg" width="48%" alt="สร้างคลิปและโปสเตอร์ด้วย AI แบบมือโปร" />
   </a>
   &nbsp;
-  <a href="./certificates/google-prompting-essentials.jpg">
-    <img src="./certificates/google-prompting-essentials.jpg" width="48%" alt="Google Prompting Essentials Certificate" />
+  <a href="./certificates/google-ai-essentials.jpg">
+    <img src="./certificates/google-ai-essentials.jpg" width="48%" alt="Google AI Essentials Certificate" />
   </a>
 </p>
 
 <p align="center">
+  <a href="./certificates/google-prompting-essentials.jpg">
+    <img src="./certificates/google-prompting-essentials.jpg" width="48%" alt="Google Prompting Essentials Certificate" />
+  </a>
+  &nbsp;
   <a href="./certificates/seed-creator.png">
-    <img src="./certificates/seed-creator.png" width="52%" alt="SEED CREATOR AI Literacy Certificate" />
+    <img src="./certificates/seed-creator.png" width="48%" alt="SEED CREATOR AI Literacy Certificate" />
   </a>
 </p>
 
 | Certificate | Issuer / Organizer | Date | Credential |
 | :--- | :--- | :---: | :---: |
+| **สร้างคลิปและโปสเตอร์ด้วย AI แบบมือโปร** | มูลนิธิเพื่อการพัฒนาดิจิทัล · ATSI · Triangle Soft · Microsoft | Jul 2026 (2569) | Completed |
 | **Google AI Essentials** *(5 Courses)* | Google · Coursera | Sep 2025 | <a href="ใส่ลิงก์_VERIFY_AI_ESSENTIALS_ที่นี่"><img src="https://img.shields.io/badge/Verify-Coursera-0056D2?style=flat-square&logo=coursera&logoColor=white" alt="Verify" /></a> |
 | **Google Prompting Essentials** *(4 Courses)* | Google · Coursera | Sep 2025 | <a href="ใส่ลิงก์_VERIFY_PROMPTING_ที่นี่"><img src="https://img.shields.io/badge/Verify-Coursera-0056D2?style=flat-square&logo=coursera&logoColor=white" alt="Verify" /></a> |
 | **BOOT CAMP: SEED CREATOR** *(AI Literacy พลเมืองฉลาดใช้ AI, 6 hrs)* | ยกกำลังสุข · RUTS · CVM · สสส. | 2025 (2568) | Completed |
@@ -118,44 +124,17 @@
 
 <br />
 
-**1. Google AI Essentials (5 Courses — Sep 18, 2025)**
+**1. สร้างคลิปและโปสเตอร์ด้วย AI แบบมือโปร (25 กรกฎาคม พ.ศ. 2569)**
+- มอบโดย: มูลนิธิเพื่อการพัฒนาดิจิทัล (The Digital Development Foundation), สมาคมอุตสาหกรรมซอฟต์แวร์ไทย (ATSI), บริษัท ไทรแองเกิ้ลซอฟท์ จำกัด (Triangle Soft) และบริษัท ไมโครซอฟท์ (ประเทศไทย) จำกัด (Microsoft)
+- ผู้ลงนามรับรอง: ดร. วิฑูรย์ สิมะโชคดี (ประธานกรรมการ มูลนิธิเพื่อการพัฒนาดิจิทัล), ดร. นรัตถ์ สาระมาน (นายกสมาคมอุตสาหกรรมซอฟต์แวร์ไทย), นางสาวยุวดี แซ่โก่ย (ประธานเจ้าหน้าที่บริหาร บริษัท ไทรแองเกิ้ลซอฟท์ จำกัด) และนางสุภารัตน์ จูระมงคล (ผู้อำนวยการด้านทักษะเอไอ บริษัท ไมโครซอฟท์ (ประเทศไทย) จำกัด)
+
+**2. Google AI Essentials (5 Courses — Sep 18, 2025)**
 - Introduction to AI
 - Maximize Productivity With AI Tools
 - Discover the Art of Prompting
 - Use AI Responsibly
 - Stay Ahead of the AI Curve
 
-**2. Google Prompting Essentials (4 Courses — Sep 18, 2025)**
+**3. Google Prompting Essentials (4 Courses — Sep 18, 2025)**
 - Start Writing Prompts like a Pro
-- Design Prompts for Everyday Work Tasks
-- Speed Up Data Analysis and Presentation Building
-- Use AI as a Creative or Expert Partner
-
-**3. BOOT CAMP: SEED CREATOR — AI Literacy (6 Hours — 2568)**
-- โครงการบ่มเพาะเมล็ดพันธุ์พลเมืองนักสื่อสารสุขภาวะ *(Citizen Health Communicator Program)*
-- ภายใต้ความร่วมมือ: ศูนย์สร้างสรรค์เพื่อเด็กเยาวชนและครอบครัว (ยกกำลังสุข), คณะครุศาสตร์อุตสาหกรรมและเทคโนโลยี มทร.ศรีวิชัย (RUTS) และศูนย์บริหารเครือข่ายการผลิตและพัฒนากำลังคนอาชีวศึกษา (CVM) สาขาวิชาเทคโนโลยีสารสนเทศ
-- สนับสนุนโดย: สำนักงานกองทุนสนับสนุนการสร้างเสริมสุขภาพ (สสส.)
-
-</details>
-
----
-
-### 🌐 Socials
-
-<p align="left">
-  <a href="https://www.github.com/thawisuth5485-a11y" target="_blank" rel="noreferrer">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" />
-      <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" />
-    </picture>
-  </a>
-  &nbsp;
-  <a href="ใส่ลิงก์โปรไฟล์_FACEBOOK_จริงที่นี่" target="_blank" rel="noreferrer">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" />
-      <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" width="32" height="32" alt="Facebook" title="Facebook" />
-    </picture>
-  </a>
-</p>
+- Design Prompts for Everyday
