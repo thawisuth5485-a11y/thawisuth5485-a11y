@@ -60,6 +60,22 @@
   <img src="https://img.shields.io/badge/SEED_CREATOR-AI_Literacy-7CB342?style=for-the-badge" alt="SEED CREATOR AI Literacy" />
 </p>
 
+<p align="center">
+  <a href="./certificates/google-ai-essentials.jpg">
+    <img src="./certificates/google-ai-essentials.jpg" width="48%" alt="Google AI Essentials Certificate" />
+  </a>
+  &nbsp;
+  <a href="./certificates/google-prompting-essentials.jpg">
+    <img src="./certificates/google-prompting-essentials.jpg" width="48%" alt="Google Prompting Essentials Certificate" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="./certificates/seed-creator.png">
+    <img src="./certificates/seed-creator.png" width="52%" alt="SEED CREATOR AI Literacy Certificate" />
+  </a>
+</p>
+
 | Certificate | Issuer / Organizer | Date | Credential |
 | :--- | :--- | :---: | :---: |
 | **Google AI Essentials** *(5 Courses)* | Google · Coursera | Sep 2025 | <a href="ใส่ลิงก์_VERIFY_AI_ESSENTIALS_ที่นี่"><img src="https://img.shields.io/badge/Verify-Coursera-0056D2?style=flat-square&logo=coursera&logoColor=white" alt="Verify" /></a> |
@@ -90,23 +106,6 @@
 - สนับสนุนโดย: สำนักงานกองทุนสนับสนุนการสร้างเสริมสุขภาพ (สสส.)
 
 </details>
-
-<!--
-หากอัปโหลดรูปภาพใบเซอร์ลงโฟลเดอร์ certificates/ ใน repo โปรไฟล์แล้ว
-สามารถลบเครื่องหมายคอมเมนต์บรรทัดบนและล่างนี้ออกเพื่อโชว์รูปใบเซอร์บนหน้าโปรไฟล์ได้ครับ:
-
-<details>
-<summary><b>🖼️ ดูรูปภาพเกียรติบัตร (Certificate Images)</b></summary>
-<br />
-<p align="center">
-  <img src="./certificates/google-ai-essentials.jpg" width="48%" alt="Google AI Essentials" />
-  <img src="./certificates/google-prompting-essentials.jpg" width="48%" alt="Google Prompting Essentials" />
-</p>
-<p align="center">
-  <img src="./certificates/seed-creator.png" width="48%" alt="SEED CREATOR AI Literacy" />
-</p>
-</details>
--->
 
 ---
 
